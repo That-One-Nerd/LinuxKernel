@@ -5,6 +5,7 @@ namespace LinuxKernel
         static void Main()
         {
             Console.WriteLine("Hello, World!");
+			ShortcutUtils.Adjoint();
         }
     }
 }
